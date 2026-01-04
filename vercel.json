@@ -1,0 +1,7 @@
+{
+    "buildCommand": "cd flashgenius && npm install && npm run build",
+    "outputDirectory": "flashgenius/dist",
+    "installCommand": "cd flashgenius && npm install",
+    "framework": null,
+    "devCommand": "cd flashgenius && npm run dev"
+}
