@@ -1,0 +1,5 @@
+{
+  "name": "FlashGenius",
+  "description": "A smart, free flashcard maker powered by Gemini AI. Create decks manually or generate them instantly from any topic.",
+  "requestFramePermissions": []
+}
